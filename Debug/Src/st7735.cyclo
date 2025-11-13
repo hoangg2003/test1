@@ -1,0 +1,11 @@
+../Src/st7735.c:20:7:delay_ms	2
+../Src/st7735.c:24:6:ST7735_SendCommand	1
+../Src/st7735.c:31:6:ST7735_SendData	1
+../Src/st7735.c:39:7:st7735_senddata16	1
+../Src/st7735.c:46:7:ST7735_SetAddressWindow	1
+../Src/st7735.c:61:7:ST7735_DrawPixel	3
+../Src/st7735.c:68:7:ST7735_Init	1
+../Src/st7735.c:192:7:ST7735_FillRect	6
+../Src/st7735.c:212:7:ST7735_FillScreen	1
+../Src/st7735.c:216:7:ST7735_DrawChar	7
+../Src/st7735.c:239:7:ST7735_DrawString	3
